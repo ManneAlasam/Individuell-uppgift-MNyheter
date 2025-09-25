@@ -1,0 +1,154 @@
+/*Allmän styling*/
+#sidemenu-title {
+  display: flex;
+  justify-content: center;
+  background-color: var(--primary-button-color);
+  color: var(--secondary-text-color);
+  height: auto;
+  padding: 0.5rem 0.5rem;
+  margin: 0.5rem 0.5rem;
+}
+
+.sidemenu-news {
+  display: flex;
+  text-decoration: none;
+  color: var(--primary-text-color);
+  justify-content: left;
+  align-items: center;
+  padding: 0.5rem 0.5rem;
+  margin: 0.5rem 0.5rem;
+  background-color: white;
+  box-shadow: 0 4px 8px -4px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s;
+}
+
+.sidemenu-news:hover {
+  background-color: var(--hover-color);
+  cursor: pointer;
+}
+
+.image-size-sidemenu {
+  width: 5rem;
+  margin-right: 0.5rem;
+}
+/*Huvudinnehåll styling*/
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 0.5rem 0.5rem;
+  margin: 0.5rem 0.5rem;
+  background-color: var(--primary-background-color);
+  box-shadow: 0 4px 8px -4px rgba(0, 0, 0, 0.3);
+}
+
+.news-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  margin-bottom: 1rem;
+}
+
+.headline {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.publisher-container {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgb(240, 240, 240);
+}
+
+.publisher-container p {
+  font-weight: normal;
+}
+
+.publisher-container p span {
+  font-weight: bold;
+}
+
+.publisher-container .date {
+  font-weight: normal;
+  color: rgb(196, 196, 196);
+}
+
+.read-more a {
+  text-decoration: none;
+  color: var(--primary-button-color);
+}
+.read-more a:hover {
+  text-decoration: none;
+  color: var(--secondary-button-color);
+}
+
+/*Responsiv design*/
+@media screen and (min-width: 620px) {
+  .sidemenu-news {
+    font-size: 18px;
+    justify-content: left;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  main {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .sidemenu {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #sidemenu-title {
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    padding: 0.8rem 0.8rem;
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .sidemenu-news {
+    width: 400px;
+    font-size: 18px;
+    justify-content: left;
+    margin-top: 1px;
+  }
+
+  .content-wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    max-width: 800px;
+    gap: 0.1rem;
+  }
+
+  .content {
+    margin-top: 0.5rem;
+  }
+
+  .publisher-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  h1 {
+    font-size: 3rem;
+  }
+}

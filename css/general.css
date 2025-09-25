@@ -1,0 +1,22 @@
+:root {
+  --primary-background-color: white;
+  --secondary-background-color: rgb(240, 240, 240);
+  --primary-text-color: rgb(51, 51, 51);
+  --secondary-text-color: white;
+  --primary-button-color: rgb(0, 175, 245);
+  --secondary-button-color: rgb(1, 159, 221);
+  --hover-color: rgb(241, 241, 241);
+  --font-family: "Roboto", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--secondary-background-color);
+  font-family: var(--font-family);
+  padding-top: 4rem;
+}
